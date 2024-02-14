@@ -1,4 +1,3 @@
-This page will provide guidance to create your branch for develop, feature, and realise. 
 
 # GitHub Branching Strategy for Migrating Static Website
 
