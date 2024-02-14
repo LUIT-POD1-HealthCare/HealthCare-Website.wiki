@@ -15,7 +15,7 @@ The absence of documentation and reliance on a single engineer have left HealthC
 
 The primary goal is to transition HealthCare North's website from its current costly and high-maintenance cloud server setup to a more economical and efficient AWS service, specifically leveraging a static S3 website. This move aims to reduce costs and administrative overhead. Additionally, the hospital wants to establish sound DevOps practices, including a CI/CD pipeline with proper testing mechanisms, to avoid untested changes going live.
 
-Contributors:
+**Contributors:**
 
 Team leader: Kristoffer Afferbaugh
 
