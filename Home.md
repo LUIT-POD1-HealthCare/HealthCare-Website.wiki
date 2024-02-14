@@ -18,5 +18,6 @@ The primary goal is to transition HealthCare North's website from its current co
 Contributors:
 
 Team leader: Kristoffer Afferbaugh
+
 Team members: Alexis Chavez, Andrea Meyer Munoz, Desi Beam, John White, Joseph Peter, Laura Collins
 
