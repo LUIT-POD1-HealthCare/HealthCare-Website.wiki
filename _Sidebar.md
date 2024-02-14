@@ -4,4 +4,4 @@
 
 **Table of Contents**
 
-* [Branching Strategies](
+* [Branching Strategies](https://github.com/LUIT-POD1-HealthCare/HealthCare-Website/wiki/Branching-Strategy)
