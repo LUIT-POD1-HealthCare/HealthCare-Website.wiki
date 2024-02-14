@@ -20,7 +20,7 @@
 
 6. Create environment variables using AWS_ACCESS_KEY_ID, AWS_ACCESS_KEY, AWS_SESSION_TOKEN you just created so that Terraform and use AWS API to create AWS resources. 
 
-<Windows machine>
+**Windows machine**
 
 $env:AWS_ACCESS_KEY_ID="your temp access key"
 
@@ -28,7 +28,7 @@ $env:AWS_SECRET_ACCESS_KEY="your temp secret access key"
 
 $env:AWS_SESSION_TOKEN="your temp session token"
 
-<Linux machine>
+**Linux machine**
 
 export AWS_ACCESS_KEY_ID="your temp access key"
 
