@@ -6,7 +6,7 @@
 - **Development Branch (Dev):** Represents the latest development version of the website.
 
 ## Feature Branches:
-- **Feature branches:** Created for each new feature or enhancement.
+- **Feature branches:** Created for S3 Bucket, CloudFront Distribution, Remote Backend, etc.
   - Naming convention: `feature/<feature-name>` or `feature/<issue-number>-<brief-description>`
 
 ## Release Branches:
