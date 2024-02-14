@@ -17,3 +17,11 @@
 5. Run aws configure --profile <your profile name> set aws_session_token <your temp session token you just generated> to configure a temporary session key for your profile.
 
 ![aws session token](https://miro.medium.com/v2/resize:fit:720/format:webp/1*X3lnNJiqcDX0LmxKCDtCdw.png)
+
+6. Create environment variables using AWS_ACCESS_KEY_ID, AWS_ACCESS_KEY, AWS_SESSION_TOKEN you just created so that Terraform and use AWS API to create AWS resources. 
+
+$env:AWS_ACCESS_KEY_ID="your temp access key"
+
+$env:AWS_SECRET_ACCESS_KEY="your temp secret access key"
+
+$env:AWS_SESSION_TOKEN="your temp session token"
