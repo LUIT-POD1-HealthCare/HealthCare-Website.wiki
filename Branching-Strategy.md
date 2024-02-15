@@ -20,7 +20,7 @@
 ## Pull Request Workflow:
 - Developers create feature branches from the development branch.
 - Once the feature is complete, developers create a pull request (PR) to merge their changes into the development branch.
-- PR undergoes code review by Kristoffer Afferbaugh, Joseph Peter, and John White.
+- PR undergoes code review by any member of the POD1 team.
 - After approval and successful CI/CD pipelines, the feature is merged into the development branch.
 
 ## Release Workflow:
