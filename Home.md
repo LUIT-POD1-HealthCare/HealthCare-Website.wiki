@@ -1,6 +1,6 @@
 ## Welcome to the Modernizing a Hospital's Website Infrastructure using CI/CD Pipeline##
 
-![cicdpipeline](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*3HE_uSEG9RpcZ36affqJ6A.png)
+
 
 **Background**
 
